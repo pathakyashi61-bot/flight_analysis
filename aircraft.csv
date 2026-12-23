@@ -1,0 +1,21 @@
+aircraft_id,aircraft_model,airline,total_seats
+1,Airbus A320neo,Air India,180
+2,Airbus A321neo,Air India,186
+3,Boeing 787-8,Air India,258
+4,Airbus A350-900,Air India,300
+5,Boeing 777-300ER,Air India,342
+6,Airbus A320neo,IndiGo,180
+7,Airbus A321neo,IndiGo,222
+8,ATR 72-600,IndiGo,78
+9,Airbus A320ceo,IndiGo,180
+10,Airbus A321XLR,IndiGo,180
+11,Airbus A380-800,Emirates,484
+12,Boeing 777-300ER,Emirates,354
+13,Airbus A350-900,Emirates,312
+14,Airbus A350-900,Singapore Airlines,300
+15,Boeing 787-10,Singapore Airlines,330
+16,Airbus A350-900,Qatar Airways,324
+17,Boeing 787-9,Qatar Airways,312
+18,Boeing 787-9,British Airways,216
+19,Airbus A350-900,Lufthansa,294
+20,Airbus A320neo,Lufthansa,180
